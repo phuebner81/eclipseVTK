@@ -1,0 +1,16 @@
+bin/
+target/
+.metadata/
+recommenders/
+.settings/org.eclipse.jdt.core.prefs
+
+*.class
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
+
+runtime-*/
+workspace-*/
