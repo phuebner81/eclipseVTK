@@ -6,6 +6,8 @@ This project embeds a VTK render window directly into an SWT `Canvas` by using t
 
 Mouse interaction is handled directly from SWT events and piped into the VTK render/interactor layer.
 
+The app must must be started with the lib dir in java.library.path and additonally and on system path.
+
 ## Features
 
 - Eclipse e4/RCP application model integration
